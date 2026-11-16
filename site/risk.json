@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-07T20:58:35+00:00",
-  "nws_forecast_updated": "2026-11-07T20:26:07+00:00",
+  "generated_at": "2026-11-16T20:44:27+00:00",
+  "nws_forecast_updated": "2026-11-16T19:36:07+00:00",
   "location": "McCormick Place, Chicago",
   "weather_source": "NWS forecast grid LOT/66,77 and observations at KORD",
   "model": {
@@ -18,327 +18,18 @@
   },
   "nights": [
     {
-      "night_of": "2026-11-07",
-      "morning": "2026-11-08",
+      "night_of": "2026-11-16",
+      "morning": "2026-11-17",
       "season": "fall",
       "weather": {
-        "wind": "SW at 4 m/s",
-        "wind_speed_ms": 4.1,
-        "temp_evening_c": 5.6,
-        "temp_change_c": 0.7,
-        "sky_cover_pct": 28,
+        "wind": "SW at 3 m/s",
+        "wind_speed_ms": 3.1,
+        "wind_from_deg": 206.67043694469768,
+        "temp_evening_c": 5.8,
+        "temp_change_c": 1.8,
+        "sky_cover_pct": 7,
         "rain": false,
-        "moon_pct": 3
-      },
-      "in_season": true,
-      "level": "Moderate",
-      "lights_on": {
-        "expected": 2.9,
-        "range80": [
-          0,
-          7
-        ]
-      },
-      "lights_off": {
-        "expected": 0.9,
-        "level": "Low"
-      },
-      "typical_for_date": 2.2,
-      "vs_typical": 1.29,
-      "drivers": [
-        {
-          "factor": "wind",
-          "effect": 1.36,
-          "detail": "SW at 4 m/s",
-          "notable": true
-        },
-        {
-          "factor": "temperature",
-          "effect": 0.92,
-          "detail": "6 \u00b0C in the evening, +1 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 1.06,
-          "detail": "28% cloud, dry",
-          "notable": false
-        },
-        {
-          "factor": "recent nights",
-          "effect": 0.96,
-          "detail": "1 night since a good flying night",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 1.01,
-          "detail": "3% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Wind (SW at 4 m/s) raises risk 1.4\u00d7."
-    },
-    {
-      "night_of": "2026-11-08",
-      "morning": "2026-11-09",
-      "season": "fall",
-      "weather": {
-        "wind": "NW at 3 m/s",
-        "wind_speed_ms": 2.6,
-        "temp_evening_c": 8.8,
-        "temp_change_c": 3.2,
-        "sky_cover_pct": 14,
-        "rain": false,
-        "moon_pct": 1
-      },
-      "in_season": true,
-      "level": "Moderate",
-      "lights_on": {
-        "expected": 2.5,
-        "range80": [
-          0,
-          6
-        ]
-      },
-      "lights_off": {
-        "expected": 0.8,
-        "level": "Low"
-      },
-      "typical_for_date": 2.1,
-      "vs_typical": 1.18,
-      "drivers": [
-        {
-          "factor": "wind",
-          "effect": 1.34,
-          "detail": "NW at 3 m/s",
-          "notable": true
-        },
-        {
-          "factor": "temperature",
-          "effect": 0.89,
-          "detail": "9 \u00b0C in the evening, +3 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "recent nights",
-          "effect": 0.9,
-          "detail": "2 nights since a good flying night",
-          "notable": false
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 1.1,
-          "detail": "14% cloud, dry",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 1.01,
-          "detail": "1% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Wind (NW at 3 m/s) raises risk 1.3\u00d7."
-    },
-    {
-      "night_of": "2026-11-09",
-      "morning": "2026-11-10",
-      "season": "fall",
-      "weather": {
-        "wind": "SW at 4 m/s",
-        "wind_speed_ms": 3.5,
-        "temp_evening_c": 11.0,
-        "temp_change_c": 2.2,
-        "sky_cover_pct": 20,
-        "rain": false,
-        "moon_pct": 0
-      },
-      "in_season": true,
-      "level": "Moderate",
-      "lights_on": {
-        "expected": 2.5,
-        "range80": [
-          0,
-          6
-        ]
-      },
-      "lights_off": {
-        "expected": 0.8,
-        "level": "Low"
-      },
-      "typical_for_date": 2.0,
-      "vs_typical": 1.25,
-      "drivers": [
-        {
-          "factor": "wind",
-          "effect": 1.31,
-          "detail": "SW at 4 m/s",
-          "notable": true
-        },
-        {
-          "factor": "recent nights",
-          "effect": 0.9,
-          "detail": "3 nights since a good flying night",
-          "notable": false
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 1.1,
-          "detail": "20% cloud, dry",
-          "notable": false
-        },
-        {
-          "factor": "temperature",
-          "effect": 0.96,
-          "detail": "11 \u00b0C in the evening, +2 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 1.01,
-          "detail": "0% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Wind (SW at 4 m/s) raises risk 1.3\u00d7."
-    },
-    {
-      "night_of": "2026-11-10",
-      "morning": "2026-11-11",
-      "season": "fall",
-      "weather": {
-        "wind": "light and variable",
-        "wind_speed_ms": 0.7,
-        "temp_evening_c": 9.4,
-        "temp_change_c": -1.5,
-        "sky_cover_pct": 38,
-        "rain": null,
-        "moon_pct": 2
-      },
-      "in_season": true,
-      "level": "Moderate",
-      "lights_on": {
-        "expected": 2.5,
-        "range80": [
-          0,
-          6
-        ]
-      },
-      "lights_off": {
-        "expected": 0.8,
-        "level": "Low"
-      },
-      "typical_for_date": 1.9,
-      "vs_typical": 1.28,
-      "drivers": [
-        {
-          "factor": "wind",
-          "effect": 1.13,
-          "detail": "light and variable",
-          "notable": false
-        },
-        {
-          "factor": "temperature",
-          "effect": 1.09,
-          "detail": "9 \u00b0C in the evening, -2 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 1.06,
-          "detail": "38% cloud, rain unknown",
-          "notable": false
-        },
-        {
-          "factor": "recent nights",
-          "effect": 0.98,
-          "detail": "4 nights since a good flying night",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 1.01,
-          "detail": "2% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Close to a typical night for this date."
-    },
-    {
-      "night_of": "2026-11-11",
-      "morning": "2026-11-12",
-      "season": "fall",
-      "weather": {
-        "wind": "N at 4 m/s",
-        "wind_speed_ms": 3.8,
-        "temp_evening_c": 9.2,
-        "temp_change_c": -0.3,
-        "sky_cover_pct": 68,
-        "rain": null,
-        "moon_pct": 6
-      },
-      "in_season": true,
-      "level": "Moderate",
-      "lights_on": {
-        "expected": 2.1,
-        "range80": [
-          0,
-          5
-        ]
-      },
-      "lights_off": {
-        "expected": 0.6,
-        "level": "Low"
-      },
-      "typical_for_date": 1.9,
-      "vs_typical": 1.1,
-      "drivers": [
-        {
-          "factor": "recent nights",
-          "effect": 1.21,
-          "detail": "5 nights since a good flying night",
-          "notable": false
-        },
-        {
-          "factor": "wind",
-          "effect": 0.9,
-          "detail": "N at 4 m/s",
-          "notable": false
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 0.96,
-          "detail": "68% cloud, rain unknown",
-          "notable": false
-        },
-        {
-          "factor": "temperature",
-          "effect": 1.04,
-          "detail": "9 \u00b0C in the evening, -0 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 1.01,
-          "detail": "6% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Close to a typical night for this date."
-    },
-    {
-      "night_of": "2026-11-12",
-      "morning": "2026-11-13",
-      "season": "fall",
-      "weather": {
-        "wind": "N at 5 m/s",
-        "wind_speed_ms": 5.3,
-        "temp_evening_c": 4.7,
-        "temp_change_c": -4.4,
-        "sky_cover_pct": 62,
-        "rain": null,
-        "moon_pct": 12
+        "moon_pct": 49
       },
       "in_season": true,
       "level": "Low",
@@ -351,56 +42,195 @@
       },
       "lights_off": {
         "expected": 0.5,
+        "range80": [
+          0,
+          2
+        ],
         "level": "Low"
       },
-      "typical_for_date": 1.9,
-      "vs_typical": 0.88,
+      "typical_for_date": 1.7,
+      "vs_typical": 0.98,
       "drivers": [
         {
+          "factor": "clouds and rain",
+          "effect": 1.19,
+          "detail": "7% cloud, dry",
+          "notable": false
+        },
+        {
           "factor": "recent nights",
-          "effect": 0.86,
-          "detail": "last night was a good flying night",
+          "effect": 0.88,
+          "detail": "2 nights since a good flying night",
           "notable": false
         },
         {
           "factor": "temperature",
-          "effect": 1.16,
-          "detail": "5 \u00b0C in the evening, -4 \u00b0C vs. last evening",
+          "effect": 0.92,
+          "detail": "6 \u00b0C in the evening, +2 \u00b0C vs. last evening",
           "notable": false
         },
         {
           "factor": "wind",
-          "effect": 0.9,
-          "detail": "N at 5 m/s",
-          "notable": false
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 0.98,
-          "detail": "62% cloud, rain unknown",
+          "effect": 1.01,
+          "detail": "SW at 3 m/s",
           "notable": false
         },
         {
           "factor": "moon",
-          "effect": 1.01,
-          "detail": "12% lit",
+          "effect": 1.0,
+          "detail": "49% lit",
           "notable": false
         }
       ],
       "headline": "Close to a typical night for this date."
     },
     {
-      "night_of": "2026-11-13",
-      "morning": "2026-11-14",
+      "night_of": "2026-11-17",
+      "morning": "2026-11-18",
       "season": "fall",
       "weather": {
-        "wind": "NW at 3 m/s",
-        "wind_speed_ms": 2.6,
-        "temp_evening_c": 4.2,
-        "temp_change_c": -0.6,
+        "wind": "S at 4 m/s",
+        "wind_speed_ms": 4.1,
+        "wind_from_deg": 191.67470740619328,
+        "temp_evening_c": 7.6,
+        "temp_change_c": 1.8,
+        "sky_cover_pct": 28,
+        "rain": false,
+        "moon_pct": 60
+      },
+      "in_season": true,
+      "level": "Low",
+      "lights_on": {
+        "expected": 1.4,
+        "range80": [
+          0,
+          4
+        ]
+      },
+      "lights_off": {
+        "expected": 0.4,
+        "range80": [
+          0,
+          1
+        ],
+        "level": "Low"
+      },
+      "typical_for_date": 1.7,
+      "vs_typical": 0.81,
+      "drivers": [
+        {
+          "factor": "wind",
+          "effect": 0.82,
+          "detail": "S at 4 m/s",
+          "notable": false
+        },
+        {
+          "factor": "clouds and rain",
+          "effect": 1.13,
+          "detail": "28% cloud, dry",
+          "notable": false
+        },
+        {
+          "factor": "recent nights",
+          "effect": 0.92,
+          "detail": "3 nights since a good flying night",
+          "notable": false
+        },
+        {
+          "factor": "temperature",
+          "effect": 0.95,
+          "detail": "8 \u00b0C in the evening, +2 \u00b0C vs. last evening",
+          "notable": false
+        },
+        {
+          "factor": "moon",
+          "effect": 1.0,
+          "detail": "60% lit",
+          "notable": false
+        }
+      ],
+      "headline": "Close to a typical night for this date."
+    },
+    {
+      "night_of": "2026-11-18",
+      "morning": "2026-11-19",
+      "season": "fall",
+      "weather": {
+        "wind": "S at 6 m/s",
+        "wind_speed_ms": 5.5,
+        "wind_from_deg": 198.29043433450252,
+        "temp_evening_c": 10.4,
+        "temp_change_c": 2.8,
         "sky_cover_pct": 40,
+        "rain": false,
+        "moon_pct": 70
+      },
+      "in_season": true,
+      "level": "Low",
+      "lights_on": {
+        "expected": 1.4,
+        "range80": [
+          0,
+          4
+        ]
+      },
+      "lights_off": {
+        "expected": 0.4,
+        "range80": [
+          0,
+          1
+        ],
+        "level": "Low"
+      },
+      "typical_for_date": 1.7,
+      "vs_typical": 0.83,
+      "drivers": [
+        {
+          "factor": "wind",
+          "effect": 0.82,
+          "detail": "S at 6 m/s",
+          "notable": false
+        },
+        {
+          "factor": "clouds and rain",
+          "effect": 1.09,
+          "detail": "40% cloud, dry",
+          "notable": false
+        },
+        {
+          "factor": "temperature",
+          "effect": 0.95,
+          "detail": "10 \u00b0C in the evening, +3 \u00b0C vs. last evening",
+          "notable": false
+        },
+        {
+          "factor": "recent nights",
+          "effect": 0.97,
+          "detail": "4 nights since a good flying night",
+          "notable": false
+        },
+        {
+          "factor": "moon",
+          "effect": 1.0,
+          "detail": "70% lit",
+          "notable": false
+        }
+      ],
+      "headline": "Close to a typical night for this date."
+    },
+    {
+      "night_of": "2026-11-19",
+      "morning": "2026-11-20",
+      "season": "fall",
+      "weather": {
+        "wind": "SW at 2 m/s",
+        "wind_speed_ms": 2.0,
+        "wind_from_deg": 219.1337643736099,
+        "temp_evening_c": 12.1,
+        "temp_change_c": 1.7,
+        "sky_cover_pct": 12,
         "rain": null,
-        "moon_pct": 19
+        "moon_pct": 79
       },
       "in_season": true,
       "level": "Moderate",
@@ -413,43 +243,248 @@
       },
       "lights_off": {
         "expected": 0.7,
+        "range80": [
+          0,
+          2
+        ],
         "level": "Low"
       },
-      "typical_for_date": 1.8,
-      "vs_typical": 1.23,
+      "typical_for_date": 1.7,
+      "vs_typical": 1.32,
       "drivers": [
         {
-          "factor": "wind",
-          "effect": 1.17,
-          "detail": "NW at 3 m/s",
+          "factor": "clouds and rain",
+          "effect": 1.2,
+          "detail": "12% cloud, rain unknown",
           "notable": false
         },
         {
-          "factor": "clouds and rain",
-          "effect": 1.06,
-          "detail": "40% cloud, rain unknown",
+          "factor": "wind",
+          "effect": 1.08,
+          "detail": "SW at 2 m/s",
           "notable": false
         },
         {
           "factor": "temperature",
-          "effect": 0.98,
-          "detail": "4 \u00b0C in the evening, -1 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "recent nights",
-          "effect": 1.01,
-          "detail": "last night was a good flying night",
+          "effect": 1.02,
+          "detail": "12 \u00b0C in the evening, +2 \u00b0C vs. last evening",
           "notable": false
         },
         {
           "factor": "moon",
           "effect": 1.0,
-          "detail": "19% lit",
+          "detail": "79% lit",
+          "notable": false
+        },
+        {
+          "factor": "recent nights",
+          "effect": 1.0,
+          "detail": "5 nights since a good flying night",
           "notable": false
         }
       ],
       "headline": "Close to a typical night for this date."
+    },
+    {
+      "night_of": "2026-11-20",
+      "morning": "2026-11-21",
+      "season": "fall",
+      "weather": {
+        "wind": "S at 4 m/s",
+        "wind_speed_ms": 3.9,
+        "wind_from_deg": 176.38967834082482,
+        "temp_evening_c": 12.2,
+        "temp_change_c": 0.1,
+        "sky_cover_pct": 20,
+        "rain": null,
+        "moon_pct": 87
+      },
+      "in_season": true,
+      "level": "Low",
+      "lights_on": {
+        "expected": 1.7,
+        "range80": [
+          0,
+          5
+        ]
+      },
+      "lights_off": {
+        "expected": 0.5,
+        "range80": [
+          0,
+          2
+        ],
+        "level": "Low"
+      },
+      "typical_for_date": 1.6,
+      "vs_typical": 1.04,
+      "drivers": [
+        {
+          "factor": "wind",
+          "effect": 0.7,
+          "detail": "S at 4 m/s",
+          "notable": true
+        },
+        {
+          "factor": "clouds and rain",
+          "effect": 1.19,
+          "detail": "20% cloud, rain unknown",
+          "notable": false
+        },
+        {
+          "factor": "recent nights",
+          "effect": 1.16,
+          "detail": "6 nights since a good flying night",
+          "notable": false
+        },
+        {
+          "factor": "temperature",
+          "effect": 1.09,
+          "detail": "12 \u00b0C in the evening, +0 \u00b0C vs. last evening",
+          "notable": false
+        },
+        {
+          "factor": "moon",
+          "effect": 0.99,
+          "detail": "87% lit",
+          "notable": false
+        }
+      ],
+      "headline": "Wind (S at 4 m/s) lowers risk to 0.7\u00d7."
+    },
+    {
+      "night_of": "2026-11-21",
+      "morning": "2026-11-22",
+      "season": "fall",
+      "weather": {
+        "wind": "SW at 6 m/s",
+        "wind_speed_ms": 5.9,
+        "wind_from_deg": 241.88263177247916,
+        "temp_evening_c": 13.6,
+        "temp_change_c": 1.4,
+        "sky_cover_pct": 57,
+        "rain": null,
+        "moon_pct": 93
+      },
+      "in_season": true,
+      "level": "Moderate",
+      "lights_on": {
+        "expected": 3.4,
+        "range80": [
+          0,
+          8
+        ]
+      },
+      "lights_off": {
+        "expected": 1.0,
+        "range80": [
+          0,
+          3
+        ],
+        "level": "Low"
+      },
+      "typical_for_date": 1.6,
+      "vs_typical": 2.14,
+      "drivers": [
+        {
+          "factor": "wind",
+          "effect": 1.47,
+          "detail": "SW at 6 m/s",
+          "notable": true
+        },
+        {
+          "factor": "recent nights",
+          "effect": 1.28,
+          "detail": "no good flying night in 7+ nights",
+          "notable": true
+        },
+        {
+          "factor": "clouds and rain",
+          "effect": 1.07,
+          "detail": "57% cloud, rain unknown",
+          "notable": false
+        },
+        {
+          "factor": "temperature",
+          "effect": 1.06,
+          "detail": "14 \u00b0C in the evening, +1 \u00b0C vs. last evening",
+          "notable": false
+        },
+        {
+          "factor": "moon",
+          "effect": 0.99,
+          "detail": "93% lit",
+          "notable": false
+        }
+      ],
+      "headline": "Wind (SW at 6 m/s) raises risk 1.5\u00d7; Recent nights (no good flying night in 7+ nights) raises risk 1.3\u00d7."
+    },
+    {
+      "night_of": "2026-11-22",
+      "morning": "2026-11-23",
+      "season": "fall",
+      "weather": {
+        "wind": "NW at 3 m/s",
+        "wind_speed_ms": 3.1,
+        "wind_from_deg": 315.08564409528685,
+        "temp_evening_c": 3.8,
+        "temp_change_c": -9.9,
+        "sky_cover_pct": 35,
+        "rain": null,
+        "moon_pct": 98
+      },
+      "in_season": true,
+      "level": "Moderate",
+      "lights_on": {
+        "expected": 4.3,
+        "range80": [
+          0,
+          11
+        ]
+      },
+      "lights_off": {
+        "expected": 1.3,
+        "range80": [
+          0,
+          4
+        ],
+        "level": "Low"
+      },
+      "typical_for_date": 1.6,
+      "vs_typical": 2.71,
+      "drivers": [
+        {
+          "factor": "temperature",
+          "effect": 1.46,
+          "detail": "4 \u00b0C in the evening, -10 \u00b0C vs. last evening",
+          "notable": true
+        },
+        {
+          "factor": "wind",
+          "effect": 1.34,
+          "detail": "NW at 3 m/s",
+          "notable": true
+        },
+        {
+          "factor": "recent nights",
+          "effect": 1.23,
+          "detail": "no good flying night in 7+ nights",
+          "notable": false
+        },
+        {
+          "factor": "clouds and rain",
+          "effect": 1.14,
+          "detail": "35% cloud, rain unknown",
+          "notable": false
+        },
+        {
+          "factor": "moon",
+          "effect": 0.99,
+          "detail": "98% lit",
+          "notable": false
+        }
+      ],
+      "headline": "Temperature (4 \u00b0C in the evening, -10 \u00b0C vs. last evening) raises risk 1.5\u00d7; Wind (NW at 3 m/s) raises risk 1.3\u00d7."
     }
   ],
   "next_season_start": null,

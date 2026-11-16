@@ -38,4 +38,6 @@
 - [x] `scripts/forecast.py` → `site/risk.json` (+ dated copy in `site/history/`); off-season nights flagged
 - [x] Typical weather is date-specific (±7 days), so the season curve and "vs. typical" compare like with like
 - [x] Season = dates the model was trained on (fall starts ~Aug 8, not Aug 1)
+- [x] Hero redesign: night scene where each bird = one expected collision, lit bays = lights, sky = weather; lights on/out switch
+- [x] 7-night strip as a clickable bar chart (lights on bar, lights out line)
 - [x] Website `site/index.html`: tonight's level, lights on vs. off, 7-night strip, why-tonight factors, season curve, table view, off-season state

@@ -42,10 +42,17 @@ def nightly_inputs(hourly: pd.DataFrame) -> pd.DataFrame:
     return nights
 
 
-def wind_label(u: float, v: float, speed: float) -> str:
+def wind_from(u: float, v: float, speed: float) -> float | None:
+    """Direction the wind blows from, in degrees, or None if light and variable."""
     if speed < 1 or np.hypot(u, v) < 0.5:
+        return None
+    return float(np.rad2deg(np.arctan2(-u, -v)) % 360)
+
+
+def wind_label(u: float, v: float, speed: float) -> str:
+    from_deg = wind_from(u, v, speed)
+    if from_deg is None:
         return "light and variable"
-    from_deg = np.rad2deg(np.arctan2(-u, -v)) % 360
     return f"{COMPASS[int((from_deg + 22.5) // 45) % 8]} at {speed:.0f} m/s"
 
 
@@ -142,6 +149,7 @@ def forecast_nights(hourly: pd.DataFrame, now: pd.Timestamp, n_nights: int = 7) 
             "weather": {
                 "wind": wind_label(row["wind_u"], row["wind_v"], row["wind_speed"]),
                 "wind_speed_ms": round(row["wind_speed"], 1),
+                "wind_from_deg": None if (d := wind_from(row["wind_u"], row["wind_v"], row["wind_speed"])) is None else round(d),
                 "temp_evening_c": round(row["temp_evening_c"], 1),
                 "temp_change_c": None if pd.isna(row["temp_change_24h"]) else round(row["temp_change_24h"], 1),
                 "sky_cover_pct": None if pd.isna(row["sky_cover"]) else round(100 * row["sky_cover"]),
@@ -162,13 +170,14 @@ def forecast_nights(hourly: pd.DataFrame, now: pd.Timestamp, n_nights: int = 7) 
         mu_off = float(fitted.predict(off).iloc[0])
         typical = model.typical_for(meta, on)
         mu_typical = float(fitted.predict(typical).iloc[0])
-        lo, hi = model.predictive_quantiles(np.array([mu_on]), meta.alpha, [0.1, 0.9])[0]
+        (lo, hi), (lo_off, hi_off) = model.predictive_quantiles(np.array([mu_on, mu_off]), meta.alpha, [0.1, 0.9])
         entry.update({
             "in_season": True,
             "level": str(model.level_of(np.array([mu_on]), meta.level_cutoffs)[0]),
             "lights_on": {"expected": round(mu_on, 1), "range80": [int(lo), int(hi)]},
             "lights_off": {
                 "expected": round(mu_off, 1),
+                "range80": [int(lo_off), int(hi_off)],
                 "level": str(model.level_of(np.array([mu_off]), meta.level_cutoffs)[0]),
             },
             "typical_for_date": round(mu_typical, 1),
