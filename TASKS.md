@@ -3,6 +3,7 @@
 ## Now
 
 - [ ] Watch the first few daily runs (spring forecasts start 2027-03-01)
+- [ ] Link the live forecast from sarikatt.com/projects/bird-forecast/ (sarikatt repo)
 
 ## Later
 
@@ -38,7 +39,7 @@
 - [x] Typical weather is date-specific (±7 days), so the season curve and "vs. typical" compare like with like
 - [x] Season = dates the model was trained on (fall starts ~Aug 8, not Aug 1)
 - [x] Hero redesign: night scene where each bird = one expected collision, lit bays = lights, sky = weather; lights on/out switch
-- [x] GitHub Pages site: https://sarikat.github.io/bird-forecast/
-- [x] Daily GitHub Actions run (20:30 UTC): forecast, commit `site/risk.json` + history, deploy Pages (`.github/workflows/forecast.yml`)
+- [x] Daily GitHub Actions run (20:30 UTC): forecast, commit `site/risk.json` + history (`.github/workflows/forecast.yml`)
+- [x] Hosted on Cloudflare at https://sarikatt.com/bird-forecast/ (Worker `bird-forecast`, route `sarikatt.com/bird-forecast*`, Workers Builds deploys on push); GitHub Pages turned off
 - [x] 7-night strip as a clickable bar chart (lights on bar, lights out line)
 - [x] Website `site/index.html`: tonight's level, lights on vs. off, 7-night strip, why-tonight factors, season curve, table view, off-season state

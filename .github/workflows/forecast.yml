@@ -1,6 +1,6 @@
 # Daily forecast: fetch NWS weather, write site/risk.json (+ a dated copy in
-# site/history/), commit it to main, and deploy site/ to GitHub Pages.
-# Also redeploys when the site changes on main, and can be run by hand.
+# site/history/) and commit it to main. Cloudflare Workers Builds deploys every
+# push to main to sarikatt.com/bird-forecast/ (see wrangler.jsonc).
 name: Daily forecast
 
 on:
@@ -8,14 +8,9 @@ on:
     # 20:30 UTC = 2:30 pm CST / 3:30 pm CDT, after the NWS afternoon forecast update.
     - cron: "30 20 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["site/**", ".github/workflows/forecast.yml"]
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: forecast
@@ -24,9 +19,6 @@ concurrency:
 jobs:
   forecast:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -38,11 +30,9 @@ jobs:
         run: uv sync --frozen --no-dev
 
       - name: Run the forecast
-        if: github.event_name != 'push'
         run: uv run scripts/forecast.py
 
       - name: Commit the new forecast
-        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -54,12 +44,3 @@ jobs:
             git pull --rebase
             git push
           fi
-
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-      - id: deploy
-        uses: actions/deploy-pages@v4

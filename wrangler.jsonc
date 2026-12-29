@@ -16,5 +16,5 @@
   "routes": [
     { "pattern": "sarikatt.com/bird-forecast*", "zone_name": "sarikatt.com" }
   ],
-  "workers_dev": true
+  "workers_dev": false
 }
