@@ -1,0 +1,20 @@
+// Cloudflare Worker that serves the forecast site at sarikatt.com/bird-forecast/.
+// Static assets only: the build copies site/ to dist/bird-forecast/ so asset
+// paths match the URL prefix. Deployed by Cloudflare Workers Builds on every
+// push to main, including the daily forecast commit.
+{
+  "name": "bird-forecast",
+  "compatibility_date": "2026-12-01",
+  "build": {
+    "command": "rm -rf dist && mkdir -p dist/bird-forecast && cp -R site/. dist/bird-forecast/"
+  },
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    { "pattern": "sarikatt.com/bird-forecast*", "zone_name": "sarikatt.com" }
+  ],
+  "workers_dev": true
+}
