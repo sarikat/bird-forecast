@@ -6,6 +6,9 @@ Every afternoon it pulls tonight's weather forecast, runs it through a model tra
 on decades of Chicago building-collision records, and publishes a risk level
 (Low / Moderate / High / Extreme) to a static website.
 
+**Live:** https://sarikat.github.io/bird-forecast/ — updated daily at 20:30 UTC by
+[a GitHub Actions run](.github/workflows/forecast.yml) that commits the new `site/risk.json`.
+
 ## How it works
 
 1. **Train once:** fit a count model (negative binomial) on historical nightly

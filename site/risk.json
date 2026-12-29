@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-16T20:44:27+00:00",
-  "nws_forecast_updated": "2026-11-16T19:36:07+00:00",
+  "generated_at": "2026-12-29T21:08:46+00:00",
+  "nws_forecast_updated": "2026-12-29T19:36:01+00:00",
   "location": "McCormick Place, Chicago",
   "weather_source": "NWS forecast grid LOT/66,77 and observations at KORD",
   "model": {
@@ -18,1302 +18,945 @@
   },
   "nights": [
     {
-      "night_of": "2026-11-16",
-      "morning": "2026-11-17",
-      "season": "fall",
+      "night_of": "2026-12-29",
+      "morning": "2026-12-30",
+      "season": null,
       "weather": {
-        "wind": "SW at 3 m/s",
-        "wind_speed_ms": 3.1,
-        "wind_from_deg": 206.67043694469768,
-        "temp_evening_c": 5.8,
-        "temp_change_c": 1.8,
-        "sky_cover_pct": 7,
+        "wind": "N at 1 m/s",
+        "wind_speed_ms": 1.4,
+        "wind_from_deg": 342,
+        "temp_evening_c": 0.6,
+        "temp_change_c": -1.7,
+        "sky_cover_pct": 56,
         "rain": false,
-        "moon_pct": 49
+        "moon_pct": 65
       },
-      "in_season": true,
-      "level": "Low",
-      "lights_on": {
-        "expected": 1.7,
-        "range80": [
-          0,
-          4
-        ]
-      },
-      "lights_off": {
-        "expected": 0.5,
-        "range80": [
-          0,
-          2
-        ],
-        "level": "Low"
-      },
-      "typical_for_date": 1.7,
-      "vs_typical": 0.98,
-      "drivers": [
-        {
-          "factor": "clouds and rain",
-          "effect": 1.19,
-          "detail": "7% cloud, dry",
-          "notable": false
-        },
-        {
-          "factor": "recent nights",
-          "effect": 0.88,
-          "detail": "2 nights since a good flying night",
-          "notable": false
-        },
-        {
-          "factor": "temperature",
-          "effect": 0.92,
-          "detail": "6 \u00b0C in the evening, +2 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "wind",
-          "effect": 1.01,
-          "detail": "SW at 3 m/s",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 1.0,
-          "detail": "49% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Close to a typical night for this date."
+      "in_season": false
     },
     {
-      "night_of": "2026-11-17",
-      "morning": "2026-11-18",
-      "season": "fall",
+      "night_of": "2026-12-30",
+      "morning": "2026-12-31",
+      "season": null,
       "weather": {
-        "wind": "S at 4 m/s",
-        "wind_speed_ms": 4.1,
-        "wind_from_deg": 191.67470740619328,
-        "temp_evening_c": 7.6,
-        "temp_change_c": 1.8,
-        "sky_cover_pct": 28,
+        "wind": "S at 3 m/s",
+        "wind_speed_ms": 2.8,
+        "wind_from_deg": 189,
+        "temp_evening_c": 0.0,
+        "temp_change_c": -0.6,
+        "sky_cover_pct": 44,
         "rain": false,
-        "moon_pct": 60
+        "moon_pct": 54
       },
-      "in_season": true,
-      "level": "Low",
-      "lights_on": {
-        "expected": 1.4,
-        "range80": [
-          0,
-          4
-        ]
-      },
-      "lights_off": {
-        "expected": 0.4,
-        "range80": [
-          0,
-          1
-        ],
-        "level": "Low"
-      },
-      "typical_for_date": 1.7,
-      "vs_typical": 0.81,
-      "drivers": [
-        {
-          "factor": "wind",
-          "effect": 0.82,
-          "detail": "S at 4 m/s",
-          "notable": false
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 1.13,
-          "detail": "28% cloud, dry",
-          "notable": false
-        },
-        {
-          "factor": "recent nights",
-          "effect": 0.92,
-          "detail": "3 nights since a good flying night",
-          "notable": false
-        },
-        {
-          "factor": "temperature",
-          "effect": 0.95,
-          "detail": "8 \u00b0C in the evening, +2 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 1.0,
-          "detail": "60% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Close to a typical night for this date."
+      "in_season": false
     },
     {
-      "night_of": "2026-11-18",
-      "morning": "2026-11-19",
-      "season": "fall",
+      "night_of": "2026-12-31",
+      "morning": "2027-01-01",
+      "season": null,
       "weather": {
-        "wind": "S at 6 m/s",
-        "wind_speed_ms": 5.5,
-        "wind_from_deg": 198.29043433450252,
-        "temp_evening_c": 10.4,
-        "temp_change_c": 2.8,
-        "sky_cover_pct": 40,
+        "wind": "S at 2 m/s",
+        "wind_speed_ms": 2.4,
+        "wind_from_deg": 198,
+        "temp_evening_c": 2.9,
+        "temp_change_c": 2.9,
+        "sky_cover_pct": 62,
         "rain": false,
-        "moon_pct": 70
+        "moon_pct": 43
       },
-      "in_season": true,
-      "level": "Low",
-      "lights_on": {
-        "expected": 1.4,
-        "range80": [
-          0,
-          4
-        ]
-      },
-      "lights_off": {
-        "expected": 0.4,
-        "range80": [
-          0,
-          1
-        ],
-        "level": "Low"
-      },
-      "typical_for_date": 1.7,
-      "vs_typical": 0.83,
-      "drivers": [
-        {
-          "factor": "wind",
-          "effect": 0.82,
-          "detail": "S at 6 m/s",
-          "notable": false
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 1.09,
-          "detail": "40% cloud, dry",
-          "notable": false
-        },
-        {
-          "factor": "temperature",
-          "effect": 0.95,
-          "detail": "10 \u00b0C in the evening, +3 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "recent nights",
-          "effect": 0.97,
-          "detail": "4 nights since a good flying night",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 1.0,
-          "detail": "70% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Close to a typical night for this date."
+      "in_season": false
     },
     {
-      "night_of": "2026-11-19",
-      "morning": "2026-11-20",
-      "season": "fall",
+      "night_of": "2027-01-01",
+      "morning": "2027-01-02",
+      "season": null,
       "weather": {
-        "wind": "SW at 2 m/s",
-        "wind_speed_ms": 2.0,
-        "wind_from_deg": 219.1337643736099,
-        "temp_evening_c": 12.1,
+        "wind": "N at 2 m/s",
+        "wind_speed_ms": 1.7,
+        "wind_from_deg": 14,
+        "temp_evening_c": 4.6,
         "temp_change_c": 1.7,
-        "sky_cover_pct": 12,
+        "sky_cover_pct": 75,
         "rain": null,
-        "moon_pct": 79
+        "moon_pct": 33
       },
-      "in_season": true,
-      "level": "Moderate",
-      "lights_on": {
-        "expected": 2.2,
-        "range80": [
-          0,
-          6
-        ]
-      },
-      "lights_off": {
-        "expected": 0.7,
-        "range80": [
-          0,
-          2
-        ],
-        "level": "Low"
-      },
-      "typical_for_date": 1.7,
-      "vs_typical": 1.32,
-      "drivers": [
-        {
-          "factor": "clouds and rain",
-          "effect": 1.2,
-          "detail": "12% cloud, rain unknown",
-          "notable": false
-        },
-        {
-          "factor": "wind",
-          "effect": 1.08,
-          "detail": "SW at 2 m/s",
-          "notable": false
-        },
-        {
-          "factor": "temperature",
-          "effect": 1.02,
-          "detail": "12 \u00b0C in the evening, +2 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 1.0,
-          "detail": "79% lit",
-          "notable": false
-        },
-        {
-          "factor": "recent nights",
-          "effect": 1.0,
-          "detail": "5 nights since a good flying night",
-          "notable": false
-        }
-      ],
-      "headline": "Close to a typical night for this date."
+      "in_season": false
     },
     {
-      "night_of": "2026-11-20",
-      "morning": "2026-11-21",
-      "season": "fall",
+      "night_of": "2027-01-02",
+      "morning": "2027-01-03",
+      "season": null,
       "weather": {
-        "wind": "S at 4 m/s",
-        "wind_speed_ms": 3.9,
-        "wind_from_deg": 176.38967834082482,
-        "temp_evening_c": 12.2,
-        "temp_change_c": 0.1,
-        "sky_cover_pct": 20,
+        "wind": "E at 2 m/s",
+        "wind_speed_ms": 2.2,
+        "wind_from_deg": 104,
+        "temp_evening_c": 4.2,
+        "temp_change_c": -0.4,
+        "sky_cover_pct": 60,
         "rain": null,
-        "moon_pct": 87
+        "moon_pct": 24
       },
-      "in_season": true,
-      "level": "Low",
-      "lights_on": {
-        "expected": 1.7,
-        "range80": [
-          0,
-          5
-        ]
-      },
-      "lights_off": {
-        "expected": 0.5,
-        "range80": [
-          0,
-          2
-        ],
-        "level": "Low"
-      },
-      "typical_for_date": 1.6,
-      "vs_typical": 1.04,
-      "drivers": [
-        {
-          "factor": "wind",
-          "effect": 0.7,
-          "detail": "S at 4 m/s",
-          "notable": true
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 1.19,
-          "detail": "20% cloud, rain unknown",
-          "notable": false
-        },
-        {
-          "factor": "recent nights",
-          "effect": 1.16,
-          "detail": "6 nights since a good flying night",
-          "notable": false
-        },
-        {
-          "factor": "temperature",
-          "effect": 1.09,
-          "detail": "12 \u00b0C in the evening, +0 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 0.99,
-          "detail": "87% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Wind (S at 4 m/s) lowers risk to 0.7\u00d7."
+      "in_season": false
     },
     {
-      "night_of": "2026-11-21",
-      "morning": "2026-11-22",
-      "season": "fall",
+      "night_of": "2027-01-03",
+      "morning": "2027-01-04",
+      "season": null,
       "weather": {
-        "wind": "SW at 6 m/s",
-        "wind_speed_ms": 5.9,
-        "wind_from_deg": 241.88263177247916,
-        "temp_evening_c": 13.6,
-        "temp_change_c": 1.4,
-        "sky_cover_pct": 57,
+        "wind": "E at 5 m/s",
+        "wind_speed_ms": 4.9,
+        "wind_from_deg": 111,
+        "temp_evening_c": 5.7,
+        "temp_change_c": 1.5,
+        "sky_cover_pct": 71,
         "rain": null,
-        "moon_pct": 93
+        "moon_pct": 15
       },
-      "in_season": true,
-      "level": "Moderate",
-      "lights_on": {
-        "expected": 3.4,
-        "range80": [
-          0,
-          8
-        ]
-      },
-      "lights_off": {
-        "expected": 1.0,
-        "range80": [
-          0,
-          3
-        ],
-        "level": "Low"
-      },
-      "typical_for_date": 1.6,
-      "vs_typical": 2.14,
-      "drivers": [
-        {
-          "factor": "wind",
-          "effect": 1.47,
-          "detail": "SW at 6 m/s",
-          "notable": true
-        },
-        {
-          "factor": "recent nights",
-          "effect": 1.28,
-          "detail": "no good flying night in 7+ nights",
-          "notable": true
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 1.07,
-          "detail": "57% cloud, rain unknown",
-          "notable": false
-        },
-        {
-          "factor": "temperature",
-          "effect": 1.06,
-          "detail": "14 \u00b0C in the evening, +1 \u00b0C vs. last evening",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 0.99,
-          "detail": "93% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Wind (SW at 6 m/s) raises risk 1.5\u00d7; Recent nights (no good flying night in 7+ nights) raises risk 1.3\u00d7."
+      "in_season": false
     },
     {
-      "night_of": "2026-11-22",
-      "morning": "2026-11-23",
-      "season": "fall",
+      "night_of": "2027-01-04",
+      "morning": "2027-01-05",
+      "season": null,
       "weather": {
-        "wind": "NW at 3 m/s",
-        "wind_speed_ms": 3.1,
-        "wind_from_deg": 315.08564409528685,
-        "temp_evening_c": 3.8,
-        "temp_change_c": -9.9,
-        "sky_cover_pct": 35,
+        "wind": "SE at 4 m/s",
+        "wind_speed_ms": 4.4,
+        "wind_from_deg": 116,
+        "temp_evening_c": 7.9,
+        "temp_change_c": 2.2,
+        "sky_cover_pct": 85,
         "rain": null,
-        "moon_pct": 98
+        "moon_pct": 8
       },
-      "in_season": true,
-      "level": "Moderate",
-      "lights_on": {
-        "expected": 4.3,
-        "range80": [
-          0,
-          11
-        ]
-      },
-      "lights_off": {
-        "expected": 1.3,
-        "range80": [
-          0,
-          4
-        ],
-        "level": "Low"
-      },
-      "typical_for_date": 1.6,
-      "vs_typical": 2.71,
-      "drivers": [
-        {
-          "factor": "temperature",
-          "effect": 1.46,
-          "detail": "4 \u00b0C in the evening, -10 \u00b0C vs. last evening",
-          "notable": true
-        },
-        {
-          "factor": "wind",
-          "effect": 1.34,
-          "detail": "NW at 3 m/s",
-          "notable": true
-        },
-        {
-          "factor": "recent nights",
-          "effect": 1.23,
-          "detail": "no good flying night in 7+ nights",
-          "notable": false
-        },
-        {
-          "factor": "clouds and rain",
-          "effect": 1.14,
-          "detail": "35% cloud, rain unknown",
-          "notable": false
-        },
-        {
-          "factor": "moon",
-          "effect": 0.99,
-          "detail": "98% lit",
-          "notable": false
-        }
-      ],
-      "headline": "Temperature (4 \u00b0C in the evening, -10 \u00b0C vs. last evening) raises risk 1.5\u00d7; Wind (NW at 3 m/s) raises risk 1.3\u00d7."
+      "in_season": false
     }
   ],
-  "next_season_start": null,
+  "next_season_start": "2027-03-01",
   "season_curves": {
     "spring": [
       {
-        "morning": "2026-03-01",
+        "morning": "2027-03-01",
         "typical": 0.2
       },
       {
-        "morning": "2026-03-02",
+        "morning": "2027-03-02",
         "typical": 0.31
       },
       {
-        "morning": "2026-03-03",
+        "morning": "2027-03-03",
         "typical": 0.48
       },
       {
-        "morning": "2026-03-04",
+        "morning": "2027-03-04",
         "typical": 0.67
       },
       {
-        "morning": "2026-03-05",
+        "morning": "2027-03-05",
         "typical": 0.96
       },
       {
-        "morning": "2026-03-06",
+        "morning": "2027-03-06",
         "typical": 1.22
       },
       {
-        "morning": "2026-03-07",
+        "morning": "2027-03-07",
         "typical": 1.41
       },
       {
-        "morning": "2026-03-08",
+        "morning": "2027-03-08",
         "typical": 1.71
       },
       {
-        "morning": "2026-03-09",
+        "morning": "2027-03-09",
         "typical": 1.98
       },
       {
-        "morning": "2026-03-10",
+        "morning": "2027-03-10",
         "typical": 2.14
       },
       {
-        "morning": "2026-03-11",
+        "morning": "2027-03-11",
         "typical": 2.34
       },
       {
-        "morning": "2026-03-12",
+        "morning": "2027-03-12",
         "typical": 2.55
       },
       {
-        "morning": "2026-03-13",
+        "morning": "2027-03-13",
         "typical": 2.65
       },
       {
-        "morning": "2026-03-14",
+        "morning": "2027-03-14",
         "typical": 2.71
       },
       {
-        "morning": "2026-03-15",
+        "morning": "2027-03-15",
         "typical": 2.75
       },
       {
-        "morning": "2026-03-16",
+        "morning": "2027-03-16",
         "typical": 2.82
       },
       {
-        "morning": "2026-03-17",
+        "morning": "2027-03-17",
         "typical": 2.67
       },
       {
-        "morning": "2026-03-18",
+        "morning": "2027-03-18",
         "typical": 2.47
       },
       {
-        "morning": "2026-03-19",
+        "morning": "2027-03-19",
         "typical": 2.3
       },
       {
-        "morning": "2026-03-20",
+        "morning": "2027-03-20",
         "typical": 2.19
       },
       {
-        "morning": "2026-03-21",
+        "morning": "2027-03-21",
         "typical": 2.11
       },
       {
-        "morning": "2026-03-22",
+        "morning": "2027-03-22",
         "typical": 2.05
       },
       {
-        "morning": "2026-03-23",
+        "morning": "2027-03-23",
         "typical": 1.87
       },
       {
-        "morning": "2026-03-24",
+        "morning": "2027-03-24",
         "typical": 1.97
       },
       {
-        "morning": "2026-03-25",
+        "morning": "2027-03-25",
         "typical": 2.0
       },
       {
-        "morning": "2026-03-26",
+        "morning": "2027-03-26",
         "typical": 1.98
       },
       {
-        "morning": "2026-03-27",
+        "morning": "2027-03-27",
         "typical": 1.91
       },
       {
-        "morning": "2026-03-28",
+        "morning": "2027-03-28",
         "typical": 1.85
       },
       {
-        "morning": "2026-03-29",
+        "morning": "2027-03-29",
         "typical": 1.83
       },
       {
-        "morning": "2026-03-30",
+        "morning": "2027-03-30",
         "typical": 1.74
       },
       {
-        "morning": "2026-03-31",
+        "morning": "2027-03-31",
         "typical": 1.7
       },
       {
-        "morning": "2026-04-01",
+        "morning": "2027-04-01",
         "typical": 1.69
       },
       {
-        "morning": "2026-04-02",
+        "morning": "2027-04-02",
         "typical": 1.7
       },
       {
-        "morning": "2026-04-03",
+        "morning": "2027-04-03",
         "typical": 1.66
       },
       {
-        "morning": "2026-04-04",
+        "morning": "2027-04-04",
         "typical": 1.67
       },
       {
-        "morning": "2026-04-05",
+        "morning": "2027-04-05",
         "typical": 1.75
       },
       {
-        "morning": "2026-04-06",
+        "morning": "2027-04-06",
         "typical": 1.76
       },
       {
-        "morning": "2026-04-07",
+        "morning": "2027-04-07",
         "typical": 1.81
       },
       {
-        "morning": "2026-04-08",
+        "morning": "2027-04-08",
         "typical": 1.78
       },
       {
-        "morning": "2026-04-09",
+        "morning": "2027-04-09",
         "typical": 1.8
       },
       {
-        "morning": "2026-04-10",
+        "morning": "2027-04-10",
         "typical": 1.85
       },
       {
-        "morning": "2026-04-11",
+        "morning": "2027-04-11",
         "typical": 1.93
       },
       {
-        "morning": "2026-04-12",
+        "morning": "2027-04-12",
         "typical": 1.96
       },
       {
-        "morning": "2026-04-13",
+        "morning": "2027-04-13",
         "typical": 2.03
       },
       {
-        "morning": "2026-04-14",
+        "morning": "2027-04-14",
         "typical": 2.09
       },
       {
-        "morning": "2026-04-15",
+        "morning": "2027-04-15",
         "typical": 2.11
       },
       {
-        "morning": "2026-04-16",
+        "morning": "2027-04-16",
         "typical": 2.12
       },
       {
-        "morning": "2026-04-17",
+        "morning": "2027-04-17",
         "typical": 2.23
       },
       {
-        "morning": "2026-04-18",
+        "morning": "2027-04-18",
         "typical": 2.36
       },
       {
-        "morning": "2026-04-19",
+        "morning": "2027-04-19",
         "typical": 2.41
       },
       {
-        "morning": "2026-04-20",
+        "morning": "2027-04-20",
         "typical": 2.48
       },
       {
-        "morning": "2026-04-21",
+        "morning": "2027-04-21",
         "typical": 2.53
       },
       {
-        "morning": "2026-04-22",
+        "morning": "2027-04-22",
         "typical": 2.6
       },
       {
-        "morning": "2026-04-23",
+        "morning": "2027-04-23",
         "typical": 2.7
       },
       {
-        "morning": "2026-04-24",
+        "morning": "2027-04-24",
         "typical": 2.83
       },
       {
-        "morning": "2026-04-25",
+        "morning": "2027-04-25",
         "typical": 2.95
       },
       {
-        "morning": "2026-04-26",
+        "morning": "2027-04-26",
         "typical": 3.06
       },
       {
-        "morning": "2026-04-27",
+        "morning": "2027-04-27",
         "typical": 3.29
       },
       {
-        "morning": "2026-04-28",
+        "morning": "2027-04-28",
         "typical": 3.41
       },
       {
-        "morning": "2026-04-29",
+        "morning": "2027-04-29",
         "typical": 3.62
       },
       {
-        "morning": "2026-04-30",
+        "morning": "2027-04-30",
         "typical": 4.03
       },
       {
-        "morning": "2026-05-01",
+        "morning": "2027-05-01",
         "typical": 4.44
       },
       {
-        "morning": "2026-05-02",
+        "morning": "2027-05-02",
         "typical": 4.83
       },
       {
-        "morning": "2026-05-03",
+        "morning": "2027-05-03",
         "typical": 5.05
       },
       {
-        "morning": "2026-05-04",
+        "morning": "2027-05-04",
         "typical": 5.17
       },
       {
-        "morning": "2026-05-05",
+        "morning": "2027-05-05",
         "typical": 5.03
       },
       {
-        "morning": "2026-05-06",
+        "morning": "2027-05-06",
         "typical": 5.26
       },
       {
-        "morning": "2026-05-07",
+        "morning": "2027-05-07",
         "typical": 5.36
       },
       {
-        "morning": "2026-05-08",
+        "morning": "2027-05-08",
         "typical": 5.34
       },
       {
-        "morning": "2026-05-09",
+        "morning": "2027-05-09",
         "typical": 5.02
       },
       {
-        "morning": "2026-05-10",
+        "morning": "2027-05-10",
         "typical": 4.76
       },
       {
-        "morning": "2026-05-11",
+        "morning": "2027-05-11",
         "typical": 4.44
       },
       {
-        "morning": "2026-05-12",
+        "morning": "2027-05-12",
         "typical": 4.17
       },
       {
-        "morning": "2026-05-13",
+        "morning": "2027-05-13",
         "typical": 3.91
       },
       {
-        "morning": "2026-05-14",
+        "morning": "2027-05-14",
         "typical": 3.62
       },
       {
-        "morning": "2026-05-15",
+        "morning": "2027-05-15",
         "typical": 3.38
       },
       {
-        "morning": "2026-05-16",
+        "morning": "2027-05-16",
         "typical": 3.12
       },
       {
-        "morning": "2026-05-17",
+        "morning": "2027-05-17",
         "typical": 2.76
       },
       {
-        "morning": "2026-05-18",
+        "morning": "2027-05-18",
         "typical": 2.4
       },
       {
-        "morning": "2026-05-19",
+        "morning": "2027-05-19",
         "typical": 2.21
       },
       {
-        "morning": "2026-05-20",
+        "morning": "2027-05-20",
         "typical": 2.11
       },
       {
-        "morning": "2026-05-21",
+        "morning": "2027-05-21",
         "typical": 1.93
       },
       {
-        "morning": "2026-05-22",
+        "morning": "2027-05-22",
         "typical": 1.72
       },
       {
-        "morning": "2026-05-23",
+        "morning": "2027-05-23",
         "typical": 1.46
       },
       {
-        "morning": "2026-05-24",
+        "morning": "2027-05-24",
         "typical": 1.37
       },
       {
-        "morning": "2026-05-25",
+        "morning": "2027-05-25",
         "typical": 1.25
       },
       {
-        "morning": "2026-05-26",
+        "morning": "2027-05-26",
         "typical": 1.12
       },
       {
-        "morning": "2026-05-27",
+        "morning": "2027-05-27",
         "typical": 0.98
       },
       {
-        "morning": "2026-05-28",
+        "morning": "2027-05-28",
         "typical": 0.86
       },
       {
-        "morning": "2026-05-29",
+        "morning": "2027-05-29",
         "typical": 0.76
       },
       {
-        "morning": "2026-05-30",
+        "morning": "2027-05-30",
         "typical": 0.66
       },
       {
-        "morning": "2026-05-31",
+        "morning": "2027-05-31",
         "typical": 0.57
       }
     ],
     "fall": [
       {
-        "morning": "2026-08-09",
+        "morning": "2027-08-09",
         "typical": 0.95
       },
       {
-        "morning": "2026-08-10",
+        "morning": "2027-08-10",
         "typical": 0.86
       },
       {
-        "morning": "2026-08-11",
+        "morning": "2027-08-11",
         "typical": 0.78
       },
       {
-        "morning": "2026-08-12",
+        "morning": "2027-08-12",
         "typical": 0.72
       },
       {
-        "morning": "2026-08-13",
+        "morning": "2027-08-13",
         "typical": 0.7
       },
       {
-        "morning": "2026-08-14",
+        "morning": "2027-08-14",
         "typical": 0.68
       },
       {
-        "morning": "2026-08-15",
+        "morning": "2027-08-15",
         "typical": 0.62
       },
       {
-        "morning": "2026-08-16",
+        "morning": "2027-08-16",
         "typical": 0.58
       },
       {
-        "morning": "2026-08-17",
+        "morning": "2027-08-17",
         "typical": 0.59
       },
       {
-        "morning": "2026-08-18",
+        "morning": "2027-08-18",
         "typical": 0.55
       },
       {
-        "morning": "2026-08-19",
+        "morning": "2027-08-19",
         "typical": 0.53
       },
       {
-        "morning": "2026-08-20",
+        "morning": "2027-08-20",
         "typical": 0.53
       },
       {
-        "morning": "2026-08-21",
+        "morning": "2027-08-21",
         "typical": 0.53
       },
       {
-        "morning": "2026-08-22",
+        "morning": "2027-08-22",
         "typical": 0.53
       },
       {
-        "morning": "2026-08-23",
+        "morning": "2027-08-23",
         "typical": 0.56
       },
       {
-        "morning": "2026-08-24",
+        "morning": "2027-08-24",
         "typical": 0.55
       },
       {
-        "morning": "2026-08-25",
+        "morning": "2027-08-25",
         "typical": 0.57
       },
       {
-        "morning": "2026-08-26",
+        "morning": "2027-08-26",
         "typical": 0.6
       },
       {
-        "morning": "2026-08-27",
+        "morning": "2027-08-27",
         "typical": 0.65
       },
       {
-        "morning": "2026-08-28",
+        "morning": "2027-08-28",
         "typical": 0.71
       },
       {
-        "morning": "2026-08-29",
+        "morning": "2027-08-29",
         "typical": 0.73
       },
       {
-        "morning": "2026-08-30",
+        "morning": "2027-08-30",
         "typical": 0.81
       },
       {
-        "morning": "2026-08-31",
+        "morning": "2027-08-31",
         "typical": 0.9
       },
       {
-        "morning": "2026-09-01",
+        "morning": "2027-09-01",
         "typical": 1.02
       },
       {
-        "morning": "2026-09-02",
+        "morning": "2027-09-02",
         "typical": 1.16
       },
       {
-        "morning": "2026-09-03",
+        "morning": "2027-09-03",
         "typical": 1.33
       },
       {
-        "morning": "2026-09-04",
+        "morning": "2027-09-04",
         "typical": 1.52
       },
       {
-        "morning": "2026-09-05",
+        "morning": "2027-09-05",
         "typical": 1.76
       },
       {
-        "morning": "2026-09-06",
+        "morning": "2027-09-06",
         "typical": 2.05
       },
       {
-        "morning": "2026-09-07",
+        "morning": "2027-09-07",
         "typical": 2.35
       },
       {
-        "morning": "2026-09-08",
+        "morning": "2027-09-08",
         "typical": 2.66
       },
       {
-        "morning": "2026-09-09",
+        "morning": "2027-09-09",
         "typical": 3.0
       },
       {
-        "morning": "2026-09-10",
+        "morning": "2027-09-10",
         "typical": 3.37
       },
       {
-        "morning": "2026-09-11",
+        "morning": "2027-09-11",
         "typical": 3.67
       },
       {
-        "morning": "2026-09-12",
+        "morning": "2027-09-12",
         "typical": 3.75
       },
       {
-        "morning": "2026-09-13",
+        "morning": "2027-09-13",
         "typical": 4.08
       },
       {
-        "morning": "2026-09-14",
+        "morning": "2027-09-14",
         "typical": 4.73
       },
       {
-        "morning": "2026-09-15",
+        "morning": "2027-09-15",
         "typical": 5.02
       },
       {
-        "morning": "2026-09-16",
+        "morning": "2027-09-16",
         "typical": 5.26
       },
       {
-        "morning": "2026-09-17",
+        "morning": "2027-09-17",
         "typical": 5.48
       },
       {
-        "morning": "2026-09-18",
+        "morning": "2027-09-18",
         "typical": 5.55
       },
       {
-        "morning": "2026-09-19",
+        "morning": "2027-09-19",
         "typical": 5.64
       },
       {
-        "morning": "2026-09-20",
+        "morning": "2027-09-20",
         "typical": 5.66
       },
       {
-        "morning": "2026-09-21",
+        "morning": "2027-09-21",
         "typical": 5.62
       },
       {
-        "morning": "2026-09-22",
+        "morning": "2027-09-22",
         "typical": 5.61
       },
       {
-        "morning": "2026-09-23",
+        "morning": "2027-09-23",
         "typical": 5.49
       },
       {
-        "morning": "2026-09-24",
+        "morning": "2027-09-24",
         "typical": 5.12
       },
       {
-        "morning": "2026-09-25",
+        "morning": "2027-09-25",
         "typical": 5.08
       },
       {
-        "morning": "2026-09-26",
+        "morning": "2027-09-26",
         "typical": 5.05
       },
       {
-        "morning": "2026-09-27",
+        "morning": "2027-09-27",
         "typical": 5.07
       },
       {
-        "morning": "2026-09-28",
+        "morning": "2027-09-28",
         "typical": 5.12
       },
       {
-        "morning": "2026-09-29",
+        "morning": "2027-09-29",
         "typical": 5.22
       },
       {
-        "morning": "2026-09-30",
+        "morning": "2027-09-30",
         "typical": 5.35
       },
       {
-        "morning": "2026-10-01",
+        "morning": "2027-10-01",
         "typical": 5.49
       },
       {
-        "morning": "2026-10-02",
+        "morning": "2027-10-02",
         "typical": 5.9
       },
       {
-        "morning": "2026-10-03",
+        "morning": "2027-10-03",
         "typical": 6.31
       },
       {
-        "morning": "2026-10-04",
+        "morning": "2027-10-04",
         "typical": 6.71
       },
       {
-        "morning": "2026-10-05",
+        "morning": "2027-10-05",
         "typical": 7.11
       },
       {
-        "morning": "2026-10-06",
+        "morning": "2027-10-06",
         "typical": 7.62
       },
       {
-        "morning": "2026-10-07",
+        "morning": "2027-10-07",
         "typical": 8.27
       },
       {
-        "morning": "2026-10-08",
+        "morning": "2027-10-08",
         "typical": 9.08
       },
       {
-        "morning": "2026-10-09",
+        "morning": "2027-10-09",
         "typical": 9.57
       },
       {
-        "morning": "2026-10-10",
+        "morning": "2027-10-10",
         "typical": 10.26
       },
       {
-        "morning": "2026-10-11",
+        "morning": "2027-10-11",
         "typical": 11.1
       },
       {
-        "morning": "2026-10-12",
+        "morning": "2027-10-12",
         "typical": 11.61
       },
       {
-        "morning": "2026-10-13",
+        "morning": "2027-10-13",
         "typical": 12.16
       },
       {
-        "morning": "2026-10-14",
+        "morning": "2027-10-14",
         "typical": 12.54
       },
       {
-        "morning": "2026-10-15",
+        "morning": "2027-10-15",
         "typical": 13.36
       },
       {
-        "morning": "2026-10-16",
+        "morning": "2027-10-16",
         "typical": 13.23
       },
       {
-        "morning": "2026-10-17",
+        "morning": "2027-10-17",
         "typical": 11.94
       },
       {
-        "morning": "2026-10-18",
+        "morning": "2027-10-18",
         "typical": 10.89
       },
       {
-        "morning": "2026-10-19",
+        "morning": "2027-10-19",
         "typical": 10.13
       },
       {
-        "morning": "2026-10-20",
+        "morning": "2027-10-20",
         "typical": 9.56
       },
       {
-        "morning": "2026-10-21",
+        "morning": "2027-10-21",
         "typical": 8.73
       },
       {
-        "morning": "2026-10-22",
+        "morning": "2027-10-22",
         "typical": 8.12
       },
       {
-        "morning": "2026-10-23",
+        "morning": "2027-10-23",
         "typical": 7.2
       },
       {
-        "morning": "2026-10-24",
+        "morning": "2027-10-24",
         "typical": 6.38
       },
       {
-        "morning": "2026-10-25",
+        "morning": "2027-10-25",
         "typical": 5.65
       },
       {
-        "morning": "2026-10-26",
+        "morning": "2027-10-26",
         "typical": 5.08
       },
       {
-        "morning": "2026-10-27",
+        "morning": "2027-10-27",
         "typical": 4.64
       },
       {
-        "morning": "2026-10-28",
+        "morning": "2027-10-28",
         "typical": 4.16
       },
       {
-        "morning": "2026-10-29",
+        "morning": "2027-10-29",
         "typical": 3.8
       },
       {
-        "morning": "2026-10-30",
+        "morning": "2027-10-30",
         "typical": 3.49
       },
       {
-        "morning": "2026-10-31",
+        "morning": "2027-10-31",
         "typical": 3.2
       },
       {
-        "morning": "2026-11-01",
+        "morning": "2027-11-01",
         "typical": 3.0
       },
       {
-        "morning": "2026-11-02",
+        "morning": "2027-11-02",
         "typical": 2.83
       },
       {
-        "morning": "2026-11-03",
+        "morning": "2027-11-03",
         "typical": 2.67
       },
       {
-        "morning": "2026-11-04",
+        "morning": "2027-11-04",
         "typical": 2.48
       },
       {
-        "morning": "2026-11-05",
+        "morning": "2027-11-05",
         "typical": 2.39
       },
       {
-        "morning": "2026-11-06",
+        "morning": "2027-11-06",
         "typical": 2.24
       },
       {
-        "morning": "2026-11-07",
+        "morning": "2027-11-07",
         "typical": 2.28
       },
       {
-        "morning": "2026-11-08",
+        "morning": "2027-11-08",
         "typical": 2.23
       },
       {
-        "morning": "2026-11-09",
+        "morning": "2027-11-09",
         "typical": 2.09
       },
       {
-        "morning": "2026-11-10",
+        "morning": "2027-11-10",
         "typical": 2.0
       },
       {
-        "morning": "2026-11-11",
+        "morning": "2027-11-11",
         "typical": 1.91
       },
       {
-        "morning": "2026-11-12",
+        "morning": "2027-11-12",
         "typical": 1.87
       },
       {
-        "morning": "2026-11-13",
+        "morning": "2027-11-13",
         "typical": 1.89
       },
       {
-        "morning": "2026-11-14",
+        "morning": "2027-11-14",
         "typical": 1.82
       },
       {
-        "morning": "2026-11-15",
+        "morning": "2027-11-15",
         "typical": 1.75
       },
       {
-        "morning": "2026-11-16",
+        "morning": "2027-11-16",
         "typical": 1.76
       },
       {
-        "morning": "2026-11-17",
+        "morning": "2027-11-17",
         "typical": 1.69
       },
       {
-        "morning": "2026-11-18",
+        "morning": "2027-11-18",
         "typical": 1.69
       },
       {
-        "morning": "2026-11-19",
+        "morning": "2027-11-19",
         "typical": 1.71
       },
       {
-        "morning": "2026-11-20",
+        "morning": "2027-11-20",
         "typical": 1.68
       },
       {
-        "morning": "2026-11-21",
+        "morning": "2027-11-21",
         "typical": 1.65
       },
       {
-        "morning": "2026-11-22",
+        "morning": "2027-11-22",
         "typical": 1.59
       },
       {
-        "morning": "2026-11-23",
+        "morning": "2027-11-23",
         "typical": 1.58
       },
       {
-        "morning": "2026-11-24",
+        "morning": "2027-11-24",
         "typical": 1.56
       },
       {
-        "morning": "2026-11-25",
+        "morning": "2027-11-25",
         "typical": 1.42
       },
       {
-        "morning": "2026-11-26",
+        "morning": "2027-11-26",
         "typical": 1.32
       },
       {
-        "morning": "2026-11-27",
+        "morning": "2027-11-27",
         "typical": 1.11
       },
       {
-        "morning": "2026-11-28",
+        "morning": "2027-11-28",
         "typical": 0.9
       },
       {
-        "morning": "2026-11-29",
+        "morning": "2027-11-29",
         "typical": 0.76
       },
       {
-        "morning": "2026-11-30",
+        "morning": "2027-11-30",
         "typical": 0.59
       }
     ]

@@ -1,9 +1,8 @@
 # Tasks
 
-## Now — Milestone 4: automation
+## Now
 
-- [ ] GitHub Pages
-- [ ] GitHub Actions daily cron to run forecast and deploy
+- [ ] Watch the first few daily runs (spring forecasts start 2027-03-01)
 
 ## Later
 
@@ -39,5 +38,7 @@
 - [x] Typical weather is date-specific (±7 days), so the season curve and "vs. typical" compare like with like
 - [x] Season = dates the model was trained on (fall starts ~Aug 8, not Aug 1)
 - [x] Hero redesign: night scene where each bird = one expected collision, lit bays = lights, sky = weather; lights on/out switch
+- [x] GitHub Pages site: https://sarikat.github.io/bird-forecast/
+- [x] Daily GitHub Actions run (20:30 UTC): forecast, commit `site/risk.json` + history, deploy Pages (`.github/workflows/forecast.yml`)
 - [x] 7-night strip as a clickable bar chart (lights on bar, lights out line)
 - [x] Website `site/index.html`: tonight's level, lights on vs. off, 7-night strip, why-tonight factors, season curve, table view, off-season state
