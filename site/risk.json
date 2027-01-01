@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T01:14:12+00:00",
-  "nws_forecast_updated": "2026-12-30T23:40:55+00:00",
+  "generated_at": "2027-01-01T01:30:44+00:00",
+  "nws_forecast_updated": "2026-12-31T19:41:07+00:00",
   "location": "McCormick Place, Chicago",
   "weather_source": "NWS forecast grid LOT/66,77 and observations at KORD",
   "model": {
@@ -18,32 +18,16 @@
   },
   "nights": [
     {
-      "night_of": "2026-12-30",
-      "morning": "2026-12-31",
-      "season": null,
-      "weather": {
-        "wind": "S at 3 m/s",
-        "wind_speed_ms": 2.7,
-        "wind_from_deg": 196,
-        "temp_evening_c": -0.1,
-        "temp_change_c": -0.4,
-        "sky_cover_pct": 28,
-        "rain": false,
-        "moon_pct": 54
-      },
-      "in_season": false
-    },
-    {
       "night_of": "2026-12-31",
       "morning": "2027-01-01",
       "season": null,
       "weather": {
         "wind": "S at 3 m/s",
-        "wind_speed_ms": 3.0,
-        "wind_from_deg": 198,
-        "temp_evening_c": 3.8,
-        "temp_change_c": 3.9,
-        "sky_cover_pct": 37,
+        "wind_speed_ms": 2.8,
+        "wind_from_deg": 199,
+        "temp_evening_c": 2.6,
+        "temp_change_c": 4.9,
+        "sky_cover_pct": 51,
         "rain": false,
         "moon_pct": 43
       },
@@ -54,12 +38,12 @@
       "morning": "2027-01-02",
       "season": null,
       "weather": {
-        "wind": "NE at 3 m/s",
-        "wind_speed_ms": 3.0,
-        "wind_from_deg": 32,
-        "temp_evening_c": 3.6,
-        "temp_change_c": -0.1,
-        "sky_cover_pct": 77,
+        "wind": "NE at 4 m/s",
+        "wind_speed_ms": 3.7,
+        "wind_from_deg": 46,
+        "temp_evening_c": 2.9,
+        "temp_change_c": 0.3,
+        "sky_cover_pct": 67,
         "rain": false,
         "moon_pct": 33
       },
@@ -70,13 +54,13 @@
       "morning": "2027-01-03",
       "season": null,
       "weather": {
-        "wind": "SE at 3 m/s",
-        "wind_speed_ms": 3.2,
-        "wind_from_deg": 116,
-        "temp_evening_c": 4.0,
-        "temp_change_c": 0.4,
-        "sky_cover_pct": 52,
-        "rain": null,
+        "wind": "SE at 5 m/s",
+        "wind_speed_ms": 5.1,
+        "wind_from_deg": 124,
+        "temp_evening_c": 2.2,
+        "temp_change_c": -0.7,
+        "sky_cover_pct": 42,
+        "rain": false,
         "moon_pct": 24
       },
       "in_season": false
@@ -86,12 +70,12 @@
       "morning": "2027-01-04",
       "season": null,
       "weather": {
-        "wind": "SE at 6 m/s",
-        "wind_speed_ms": 5.7,
-        "wind_from_deg": 120,
-        "temp_evening_c": 6.0,
-        "temp_change_c": 1.9,
-        "sky_cover_pct": 81,
+        "wind": "SE at 5 m/s",
+        "wind_speed_ms": 5.1,
+        "wind_from_deg": 137,
+        "temp_evening_c": 5.8,
+        "temp_change_c": 3.6,
+        "sky_cover_pct": 78,
         "rain": null,
         "moon_pct": 15
       },
@@ -102,12 +86,12 @@
       "morning": "2027-01-05",
       "season": null,
       "weather": {
-        "wind": "SE at 4 m/s",
-        "wind_speed_ms": 3.7,
-        "wind_from_deg": 152,
-        "temp_evening_c": 8.2,
-        "temp_change_c": 2.2,
-        "sky_cover_pct": 82,
+        "wind": "S at 3 m/s",
+        "wind_speed_ms": 3.0,
+        "wind_from_deg": 192,
+        "temp_evening_c": 9.3,
+        "temp_change_c": 3.5,
+        "sky_cover_pct": 77,
         "rain": null,
         "moon_pct": 8
       },
@@ -118,14 +102,30 @@
       "morning": "2027-01-06",
       "season": null,
       "weather": {
-        "wind": "S at 2 m/s",
-        "wind_speed_ms": 1.9,
-        "wind_from_deg": 170,
-        "temp_evening_c": 7.8,
-        "temp_change_c": -0.4,
+        "wind": "SW at 2 m/s",
+        "wind_speed_ms": 1.6,
+        "wind_from_deg": 208,
+        "temp_evening_c": 7.1,
+        "temp_change_c": -2.2,
         "sky_cover_pct": 66,
         "rain": null,
         "moon_pct": 3
+      },
+      "in_season": false
+    },
+    {
+      "night_of": "2027-01-06",
+      "morning": "2027-01-07",
+      "season": null,
+      "weather": {
+        "wind": "SW at 2 m/s",
+        "wind_speed_ms": 1.5,
+        "wind_from_deg": 225,
+        "temp_evening_c": 7.4,
+        "temp_change_c": 0.3,
+        "sky_cover_pct": 64,
+        "rain": null,
+        "moon_pct": 1
       },
       "in_season": false
     }
