@@ -1,0 +1,964 @@
+{
+  "generated_at": "2027-01-02T01:28:08+00:00",
+  "nws_forecast_updated": "2027-01-01T20:00:51+00:00",
+  "location": "McCormick Place, Chicago",
+  "weather_source": "NWS forecast grid LOT/66,77 and observations at KORD",
+  "model": {
+    "train_years": [
+      2000,
+      2016
+    ],
+    "level_cutoffs": [
+      1.796,
+      5.83,
+      12.808
+    ],
+    "lights_on_score": 17,
+    "lights_off_score": 3
+  },
+  "nights": [
+    {
+      "night_of": "2027-01-01",
+      "morning": "2027-01-02",
+      "season": null,
+      "weather": {
+        "wind": "NE at 4 m/s",
+        "wind_speed_ms": 3.6,
+        "wind_from_deg": 45,
+        "temp_evening_c": 2.8,
+        "temp_change_c": -0.7,
+        "sky_cover_pct": 74,
+        "rain": false,
+        "moon_pct": 33
+      },
+      "in_season": false
+    },
+    {
+      "night_of": "2027-01-02",
+      "morning": "2027-01-03",
+      "season": null,
+      "weather": {
+        "wind": "SE at 5 m/s",
+        "wind_speed_ms": 5.4,
+        "wind_from_deg": 127,
+        "temp_evening_c": 2.4,
+        "temp_change_c": -0.4,
+        "sky_cover_pct": 30,
+        "rain": false,
+        "moon_pct": 24
+      },
+      "in_season": false
+    },
+    {
+      "night_of": "2027-01-03",
+      "morning": "2027-01-04",
+      "season": null,
+      "weather": {
+        "wind": "SE at 8 m/s",
+        "wind_speed_ms": 7.8,
+        "wind_from_deg": 137,
+        "temp_evening_c": 4.2,
+        "temp_change_c": 1.8,
+        "sky_cover_pct": 80,
+        "rain": true,
+        "moon_pct": 15
+      },
+      "in_season": false
+    },
+    {
+      "night_of": "2027-01-04",
+      "morning": "2027-01-05",
+      "season": null,
+      "weather": {
+        "wind": "S at 3 m/s",
+        "wind_speed_ms": 3.3,
+        "wind_from_deg": 186,
+        "temp_evening_c": 9.2,
+        "temp_change_c": 5.0,
+        "sky_cover_pct": 81,
+        "rain": null,
+        "moon_pct": 8
+      },
+      "in_season": false
+    },
+    {
+      "night_of": "2027-01-05",
+      "morning": "2027-01-06",
+      "season": null,
+      "weather": {
+        "wind": "S at 2 m/s",
+        "wind_speed_ms": 2.1,
+        "wind_from_deg": 201,
+        "temp_evening_c": 8.1,
+        "temp_change_c": -1.1,
+        "sky_cover_pct": 72,
+        "rain": null,
+        "moon_pct": 3
+      },
+      "in_season": false
+    },
+    {
+      "night_of": "2027-01-06",
+      "morning": "2027-01-07",
+      "season": null,
+      "weather": {
+        "wind": "SW at 2 m/s",
+        "wind_speed_ms": 1.9,
+        "wind_from_deg": 218,
+        "temp_evening_c": 8.2,
+        "temp_change_c": 0.1,
+        "sky_cover_pct": 62,
+        "rain": null,
+        "moon_pct": 1
+      },
+      "in_season": false
+    },
+    {
+      "night_of": "2027-01-07",
+      "morning": "2027-01-08",
+      "season": null,
+      "weather": {
+        "wind": "SW at 2 m/s",
+        "wind_speed_ms": 2.1,
+        "wind_from_deg": 208,
+        "temp_evening_c": 9.3,
+        "temp_change_c": 1.1,
+        "sky_cover_pct": 76,
+        "rain": null,
+        "moon_pct": 0
+      },
+      "in_season": false
+    }
+  ],
+  "next_season_start": "2027-03-01",
+  "season_curves": {
+    "spring": [
+      {
+        "morning": "2027-03-01",
+        "typical": 0.2
+      },
+      {
+        "morning": "2027-03-02",
+        "typical": 0.31
+      },
+      {
+        "morning": "2027-03-03",
+        "typical": 0.48
+      },
+      {
+        "morning": "2027-03-04",
+        "typical": 0.67
+      },
+      {
+        "morning": "2027-03-05",
+        "typical": 0.96
+      },
+      {
+        "morning": "2027-03-06",
+        "typical": 1.22
+      },
+      {
+        "morning": "2027-03-07",
+        "typical": 1.41
+      },
+      {
+        "morning": "2027-03-08",
+        "typical": 1.71
+      },
+      {
+        "morning": "2027-03-09",
+        "typical": 1.98
+      },
+      {
+        "morning": "2027-03-10",
+        "typical": 2.14
+      },
+      {
+        "morning": "2027-03-11",
+        "typical": 2.34
+      },
+      {
+        "morning": "2027-03-12",
+        "typical": 2.55
+      },
+      {
+        "morning": "2027-03-13",
+        "typical": 2.65
+      },
+      {
+        "morning": "2027-03-14",
+        "typical": 2.71
+      },
+      {
+        "morning": "2027-03-15",
+        "typical": 2.75
+      },
+      {
+        "morning": "2027-03-16",
+        "typical": 2.82
+      },
+      {
+        "morning": "2027-03-17",
+        "typical": 2.67
+      },
+      {
+        "morning": "2027-03-18",
+        "typical": 2.47
+      },
+      {
+        "morning": "2027-03-19",
+        "typical": 2.3
+      },
+      {
+        "morning": "2027-03-20",
+        "typical": 2.19
+      },
+      {
+        "morning": "2027-03-21",
+        "typical": 2.11
+      },
+      {
+        "morning": "2027-03-22",
+        "typical": 2.05
+      },
+      {
+        "morning": "2027-03-23",
+        "typical": 1.87
+      },
+      {
+        "morning": "2027-03-24",
+        "typical": 1.97
+      },
+      {
+        "morning": "2027-03-25",
+        "typical": 2.0
+      },
+      {
+        "morning": "2027-03-26",
+        "typical": 1.98
+      },
+      {
+        "morning": "2027-03-27",
+        "typical": 1.91
+      },
+      {
+        "morning": "2027-03-28",
+        "typical": 1.85
+      },
+      {
+        "morning": "2027-03-29",
+        "typical": 1.83
+      },
+      {
+        "morning": "2027-03-30",
+        "typical": 1.74
+      },
+      {
+        "morning": "2027-03-31",
+        "typical": 1.7
+      },
+      {
+        "morning": "2027-04-01",
+        "typical": 1.69
+      },
+      {
+        "morning": "2027-04-02",
+        "typical": 1.7
+      },
+      {
+        "morning": "2027-04-03",
+        "typical": 1.66
+      },
+      {
+        "morning": "2027-04-04",
+        "typical": 1.67
+      },
+      {
+        "morning": "2027-04-05",
+        "typical": 1.75
+      },
+      {
+        "morning": "2027-04-06",
+        "typical": 1.76
+      },
+      {
+        "morning": "2027-04-07",
+        "typical": 1.81
+      },
+      {
+        "morning": "2027-04-08",
+        "typical": 1.78
+      },
+      {
+        "morning": "2027-04-09",
+        "typical": 1.8
+      },
+      {
+        "morning": "2027-04-10",
+        "typical": 1.85
+      },
+      {
+        "morning": "2027-04-11",
+        "typical": 1.93
+      },
+      {
+        "morning": "2027-04-12",
+        "typical": 1.96
+      },
+      {
+        "morning": "2027-04-13",
+        "typical": 2.03
+      },
+      {
+        "morning": "2027-04-14",
+        "typical": 2.09
+      },
+      {
+        "morning": "2027-04-15",
+        "typical": 2.11
+      },
+      {
+        "morning": "2027-04-16",
+        "typical": 2.12
+      },
+      {
+        "morning": "2027-04-17",
+        "typical": 2.23
+      },
+      {
+        "morning": "2027-04-18",
+        "typical": 2.36
+      },
+      {
+        "morning": "2027-04-19",
+        "typical": 2.41
+      },
+      {
+        "morning": "2027-04-20",
+        "typical": 2.48
+      },
+      {
+        "morning": "2027-04-21",
+        "typical": 2.53
+      },
+      {
+        "morning": "2027-04-22",
+        "typical": 2.6
+      },
+      {
+        "morning": "2027-04-23",
+        "typical": 2.7
+      },
+      {
+        "morning": "2027-04-24",
+        "typical": 2.83
+      },
+      {
+        "morning": "2027-04-25",
+        "typical": 2.95
+      },
+      {
+        "morning": "2027-04-26",
+        "typical": 3.06
+      },
+      {
+        "morning": "2027-04-27",
+        "typical": 3.29
+      },
+      {
+        "morning": "2027-04-28",
+        "typical": 3.41
+      },
+      {
+        "morning": "2027-04-29",
+        "typical": 3.62
+      },
+      {
+        "morning": "2027-04-30",
+        "typical": 4.03
+      },
+      {
+        "morning": "2027-05-01",
+        "typical": 4.44
+      },
+      {
+        "morning": "2027-05-02",
+        "typical": 4.83
+      },
+      {
+        "morning": "2027-05-03",
+        "typical": 5.05
+      },
+      {
+        "morning": "2027-05-04",
+        "typical": 5.17
+      },
+      {
+        "morning": "2027-05-05",
+        "typical": 5.03
+      },
+      {
+        "morning": "2027-05-06",
+        "typical": 5.26
+      },
+      {
+        "morning": "2027-05-07",
+        "typical": 5.36
+      },
+      {
+        "morning": "2027-05-08",
+        "typical": 5.34
+      },
+      {
+        "morning": "2027-05-09",
+        "typical": 5.02
+      },
+      {
+        "morning": "2027-05-10",
+        "typical": 4.76
+      },
+      {
+        "morning": "2027-05-11",
+        "typical": 4.44
+      },
+      {
+        "morning": "2027-05-12",
+        "typical": 4.17
+      },
+      {
+        "morning": "2027-05-13",
+        "typical": 3.91
+      },
+      {
+        "morning": "2027-05-14",
+        "typical": 3.62
+      },
+      {
+        "morning": "2027-05-15",
+        "typical": 3.38
+      },
+      {
+        "morning": "2027-05-16",
+        "typical": 3.12
+      },
+      {
+        "morning": "2027-05-17",
+        "typical": 2.76
+      },
+      {
+        "morning": "2027-05-18",
+        "typical": 2.4
+      },
+      {
+        "morning": "2027-05-19",
+        "typical": 2.21
+      },
+      {
+        "morning": "2027-05-20",
+        "typical": 2.11
+      },
+      {
+        "morning": "2027-05-21",
+        "typical": 1.93
+      },
+      {
+        "morning": "2027-05-22",
+        "typical": 1.72
+      },
+      {
+        "morning": "2027-05-23",
+        "typical": 1.46
+      },
+      {
+        "morning": "2027-05-24",
+        "typical": 1.37
+      },
+      {
+        "morning": "2027-05-25",
+        "typical": 1.25
+      },
+      {
+        "morning": "2027-05-26",
+        "typical": 1.12
+      },
+      {
+        "morning": "2027-05-27",
+        "typical": 0.98
+      },
+      {
+        "morning": "2027-05-28",
+        "typical": 0.86
+      },
+      {
+        "morning": "2027-05-29",
+        "typical": 0.76
+      },
+      {
+        "morning": "2027-05-30",
+        "typical": 0.66
+      },
+      {
+        "morning": "2027-05-31",
+        "typical": 0.57
+      }
+    ],
+    "fall": [
+      {
+        "morning": "2027-08-09",
+        "typical": 0.95
+      },
+      {
+        "morning": "2027-08-10",
+        "typical": 0.86
+      },
+      {
+        "morning": "2027-08-11",
+        "typical": 0.78
+      },
+      {
+        "morning": "2027-08-12",
+        "typical": 0.72
+      },
+      {
+        "morning": "2027-08-13",
+        "typical": 0.7
+      },
+      {
+        "morning": "2027-08-14",
+        "typical": 0.68
+      },
+      {
+        "morning": "2027-08-15",
+        "typical": 0.62
+      },
+      {
+        "morning": "2027-08-16",
+        "typical": 0.58
+      },
+      {
+        "morning": "2027-08-17",
+        "typical": 0.59
+      },
+      {
+        "morning": "2027-08-18",
+        "typical": 0.55
+      },
+      {
+        "morning": "2027-08-19",
+        "typical": 0.53
+      },
+      {
+        "morning": "2027-08-20",
+        "typical": 0.53
+      },
+      {
+        "morning": "2027-08-21",
+        "typical": 0.53
+      },
+      {
+        "morning": "2027-08-22",
+        "typical": 0.53
+      },
+      {
+        "morning": "2027-08-23",
+        "typical": 0.56
+      },
+      {
+        "morning": "2027-08-24",
+        "typical": 0.55
+      },
+      {
+        "morning": "2027-08-25",
+        "typical": 0.57
+      },
+      {
+        "morning": "2027-08-26",
+        "typical": 0.6
+      },
+      {
+        "morning": "2027-08-27",
+        "typical": 0.65
+      },
+      {
+        "morning": "2027-08-28",
+        "typical": 0.71
+      },
+      {
+        "morning": "2027-08-29",
+        "typical": 0.73
+      },
+      {
+        "morning": "2027-08-30",
+        "typical": 0.81
+      },
+      {
+        "morning": "2027-08-31",
+        "typical": 0.9
+      },
+      {
+        "morning": "2027-09-01",
+        "typical": 1.02
+      },
+      {
+        "morning": "2027-09-02",
+        "typical": 1.16
+      },
+      {
+        "morning": "2027-09-03",
+        "typical": 1.33
+      },
+      {
+        "morning": "2027-09-04",
+        "typical": 1.52
+      },
+      {
+        "morning": "2027-09-05",
+        "typical": 1.76
+      },
+      {
+        "morning": "2027-09-06",
+        "typical": 2.05
+      },
+      {
+        "morning": "2027-09-07",
+        "typical": 2.35
+      },
+      {
+        "morning": "2027-09-08",
+        "typical": 2.66
+      },
+      {
+        "morning": "2027-09-09",
+        "typical": 3.0
+      },
+      {
+        "morning": "2027-09-10",
+        "typical": 3.37
+      },
+      {
+        "morning": "2027-09-11",
+        "typical": 3.67
+      },
+      {
+        "morning": "2027-09-12",
+        "typical": 3.75
+      },
+      {
+        "morning": "2027-09-13",
+        "typical": 4.08
+      },
+      {
+        "morning": "2027-09-14",
+        "typical": 4.73
+      },
+      {
+        "morning": "2027-09-15",
+        "typical": 5.02
+      },
+      {
+        "morning": "2027-09-16",
+        "typical": 5.26
+      },
+      {
+        "morning": "2027-09-17",
+        "typical": 5.48
+      },
+      {
+        "morning": "2027-09-18",
+        "typical": 5.55
+      },
+      {
+        "morning": "2027-09-19",
+        "typical": 5.64
+      },
+      {
+        "morning": "2027-09-20",
+        "typical": 5.66
+      },
+      {
+        "morning": "2027-09-21",
+        "typical": 5.62
+      },
+      {
+        "morning": "2027-09-22",
+        "typical": 5.61
+      },
+      {
+        "morning": "2027-09-23",
+        "typical": 5.49
+      },
+      {
+        "morning": "2027-09-24",
+        "typical": 5.12
+      },
+      {
+        "morning": "2027-09-25",
+        "typical": 5.08
+      },
+      {
+        "morning": "2027-09-26",
+        "typical": 5.05
+      },
+      {
+        "morning": "2027-09-27",
+        "typical": 5.07
+      },
+      {
+        "morning": "2027-09-28",
+        "typical": 5.12
+      },
+      {
+        "morning": "2027-09-29",
+        "typical": 5.22
+      },
+      {
+        "morning": "2027-09-30",
+        "typical": 5.35
+      },
+      {
+        "morning": "2027-10-01",
+        "typical": 5.49
+      },
+      {
+        "morning": "2027-10-02",
+        "typical": 5.9
+      },
+      {
+        "morning": "2027-10-03",
+        "typical": 6.31
+      },
+      {
+        "morning": "2027-10-04",
+        "typical": 6.71
+      },
+      {
+        "morning": "2027-10-05",
+        "typical": 7.11
+      },
+      {
+        "morning": "2027-10-06",
+        "typical": 7.62
+      },
+      {
+        "morning": "2027-10-07",
+        "typical": 8.27
+      },
+      {
+        "morning": "2027-10-08",
+        "typical": 9.08
+      },
+      {
+        "morning": "2027-10-09",
+        "typical": 9.57
+      },
+      {
+        "morning": "2027-10-10",
+        "typical": 10.26
+      },
+      {
+        "morning": "2027-10-11",
+        "typical": 11.1
+      },
+      {
+        "morning": "2027-10-12",
+        "typical": 11.61
+      },
+      {
+        "morning": "2027-10-13",
+        "typical": 12.16
+      },
+      {
+        "morning": "2027-10-14",
+        "typical": 12.54
+      },
+      {
+        "morning": "2027-10-15",
+        "typical": 13.36
+      },
+      {
+        "morning": "2027-10-16",
+        "typical": 13.23
+      },
+      {
+        "morning": "2027-10-17",
+        "typical": 11.94
+      },
+      {
+        "morning": "2027-10-18",
+        "typical": 10.89
+      },
+      {
+        "morning": "2027-10-19",
+        "typical": 10.13
+      },
+      {
+        "morning": "2027-10-20",
+        "typical": 9.56
+      },
+      {
+        "morning": "2027-10-21",
+        "typical": 8.73
+      },
+      {
+        "morning": "2027-10-22",
+        "typical": 8.12
+      },
+      {
+        "morning": "2027-10-23",
+        "typical": 7.2
+      },
+      {
+        "morning": "2027-10-24",
+        "typical": 6.38
+      },
+      {
+        "morning": "2027-10-25",
+        "typical": 5.65
+      },
+      {
+        "morning": "2027-10-26",
+        "typical": 5.08
+      },
+      {
+        "morning": "2027-10-27",
+        "typical": 4.64
+      },
+      {
+        "morning": "2027-10-28",
+        "typical": 4.16
+      },
+      {
+        "morning": "2027-10-29",
+        "typical": 3.8
+      },
+      {
+        "morning": "2027-10-30",
+        "typical": 3.49
+      },
+      {
+        "morning": "2027-10-31",
+        "typical": 3.2
+      },
+      {
+        "morning": "2027-11-01",
+        "typical": 3.0
+      },
+      {
+        "morning": "2027-11-02",
+        "typical": 2.83
+      },
+      {
+        "morning": "2027-11-03",
+        "typical": 2.67
+      },
+      {
+        "morning": "2027-11-04",
+        "typical": 2.48
+      },
+      {
+        "morning": "2027-11-05",
+        "typical": 2.39
+      },
+      {
+        "morning": "2027-11-06",
+        "typical": 2.24
+      },
+      {
+        "morning": "2027-11-07",
+        "typical": 2.28
+      },
+      {
+        "morning": "2027-11-08",
+        "typical": 2.23
+      },
+      {
+        "morning": "2027-11-09",
+        "typical": 2.09
+      },
+      {
+        "morning": "2027-11-10",
+        "typical": 2.0
+      },
+      {
+        "morning": "2027-11-11",
+        "typical": 1.91
+      },
+      {
+        "morning": "2027-11-12",
+        "typical": 1.87
+      },
+      {
+        "morning": "2027-11-13",
+        "typical": 1.89
+      },
+      {
+        "morning": "2027-11-14",
+        "typical": 1.82
+      },
+      {
+        "morning": "2027-11-15",
+        "typical": 1.75
+      },
+      {
+        "morning": "2027-11-16",
+        "typical": 1.76
+      },
+      {
+        "morning": "2027-11-17",
+        "typical": 1.69
+      },
+      {
+        "morning": "2027-11-18",
+        "typical": 1.69
+      },
+      {
+        "morning": "2027-11-19",
+        "typical": 1.71
+      },
+      {
+        "morning": "2027-11-20",
+        "typical": 1.68
+      },
+      {
+        "morning": "2027-11-21",
+        "typical": 1.65
+      },
+      {
+        "morning": "2027-11-22",
+        "typical": 1.59
+      },
+      {
+        "morning": "2027-11-23",
+        "typical": 1.58
+      },
+      {
+        "morning": "2027-11-24",
+        "typical": 1.56
+      },
+      {
+        "morning": "2027-11-25",
+        "typical": 1.42
+      },
+      {
+        "morning": "2027-11-26",
+        "typical": 1.32
+      },
+      {
+        "morning": "2027-11-27",
+        "typical": 1.11
+      },
+      {
+        "morning": "2027-11-28",
+        "typical": 0.9
+      },
+      {
+        "morning": "2027-11-29",
+        "typical": 0.76
+      },
+      {
+        "morning": "2027-11-30",
+        "typical": 0.59
+      }
+    ]
+  }
+}

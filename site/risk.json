@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:30:44+00:00",
-  "nws_forecast_updated": "2026-12-31T19:41:07+00:00",
+  "generated_at": "2027-01-02T01:28:08+00:00",
+  "nws_forecast_updated": "2027-01-01T20:00:51+00:00",
   "location": "McCormick Place, Chicago",
   "weather_source": "NWS forecast grid LOT/66,77 and observations at KORD",
   "model": {
@@ -18,32 +18,16 @@
   },
   "nights": [
     {
-      "night_of": "2026-12-31",
-      "morning": "2027-01-01",
-      "season": null,
-      "weather": {
-        "wind": "S at 3 m/s",
-        "wind_speed_ms": 2.8,
-        "wind_from_deg": 199,
-        "temp_evening_c": 2.6,
-        "temp_change_c": 4.9,
-        "sky_cover_pct": 51,
-        "rain": false,
-        "moon_pct": 43
-      },
-      "in_season": false
-    },
-    {
       "night_of": "2027-01-01",
       "morning": "2027-01-02",
       "season": null,
       "weather": {
         "wind": "NE at 4 m/s",
-        "wind_speed_ms": 3.7,
-        "wind_from_deg": 46,
-        "temp_evening_c": 2.9,
-        "temp_change_c": 0.3,
-        "sky_cover_pct": 67,
+        "wind_speed_ms": 3.6,
+        "wind_from_deg": 45,
+        "temp_evening_c": 2.8,
+        "temp_change_c": -0.7,
+        "sky_cover_pct": 74,
         "rain": false,
         "moon_pct": 33
       },
@@ -55,11 +39,11 @@
       "season": null,
       "weather": {
         "wind": "SE at 5 m/s",
-        "wind_speed_ms": 5.1,
-        "wind_from_deg": 124,
-        "temp_evening_c": 2.2,
-        "temp_change_c": -0.7,
-        "sky_cover_pct": 42,
+        "wind_speed_ms": 5.4,
+        "wind_from_deg": 127,
+        "temp_evening_c": 2.4,
+        "temp_change_c": -0.4,
+        "sky_cover_pct": 30,
         "rain": false,
         "moon_pct": 24
       },
@@ -70,13 +54,13 @@
       "morning": "2027-01-04",
       "season": null,
       "weather": {
-        "wind": "SE at 5 m/s",
-        "wind_speed_ms": 5.1,
+        "wind": "SE at 8 m/s",
+        "wind_speed_ms": 7.8,
         "wind_from_deg": 137,
-        "temp_evening_c": 5.8,
-        "temp_change_c": 3.6,
-        "sky_cover_pct": 78,
-        "rain": null,
+        "temp_evening_c": 4.2,
+        "temp_change_c": 1.8,
+        "sky_cover_pct": 80,
+        "rain": true,
         "moon_pct": 15
       },
       "in_season": false
@@ -87,11 +71,11 @@
       "season": null,
       "weather": {
         "wind": "S at 3 m/s",
-        "wind_speed_ms": 3.0,
-        "wind_from_deg": 192,
-        "temp_evening_c": 9.3,
-        "temp_change_c": 3.5,
-        "sky_cover_pct": 77,
+        "wind_speed_ms": 3.3,
+        "wind_from_deg": 186,
+        "temp_evening_c": 9.2,
+        "temp_change_c": 5.0,
+        "sky_cover_pct": 81,
         "rain": null,
         "moon_pct": 8
       },
@@ -102,12 +86,12 @@
       "morning": "2027-01-06",
       "season": null,
       "weather": {
-        "wind": "SW at 2 m/s",
-        "wind_speed_ms": 1.6,
-        "wind_from_deg": 208,
-        "temp_evening_c": 7.1,
-        "temp_change_c": -2.2,
-        "sky_cover_pct": 66,
+        "wind": "S at 2 m/s",
+        "wind_speed_ms": 2.1,
+        "wind_from_deg": 201,
+        "temp_evening_c": 8.1,
+        "temp_change_c": -1.1,
+        "sky_cover_pct": 72,
         "rain": null,
         "moon_pct": 3
       },
@@ -119,13 +103,29 @@
       "season": null,
       "weather": {
         "wind": "SW at 2 m/s",
-        "wind_speed_ms": 1.5,
-        "wind_from_deg": 225,
-        "temp_evening_c": 7.4,
-        "temp_change_c": 0.3,
-        "sky_cover_pct": 64,
+        "wind_speed_ms": 1.9,
+        "wind_from_deg": 218,
+        "temp_evening_c": 8.2,
+        "temp_change_c": 0.1,
+        "sky_cover_pct": 62,
         "rain": null,
         "moon_pct": 1
+      },
+      "in_season": false
+    },
+    {
+      "night_of": "2027-01-07",
+      "morning": "2027-01-08",
+      "season": null,
+      "weather": {
+        "wind": "SW at 2 m/s",
+        "wind_speed_ms": 2.1,
+        "wind_from_deg": 208,
+        "temp_evening_c": 9.3,
+        "temp_change_c": 1.1,
+        "sky_cover_pct": 76,
+        "rain": null,
+        "moon_pct": 0
       },
       "in_season": false
     }
